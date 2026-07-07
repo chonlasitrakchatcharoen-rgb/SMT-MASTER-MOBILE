@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/productionPanel"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <View android:id="@+id/miniHeader" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/miniHeaderUserValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ImageButton android:id="@+id/miniHeaderUserInfoButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/miniHeaderMachineValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/miniHeaderRuncardValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <View android:id="@+id/productionDetailSection" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/descriptionValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/materialValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/rcQuantityValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/dateCodeValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/workOrderValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/assyLotValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/waferLotValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/orderTypeValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/uomValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/lotTypeValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/reelNumberInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/timestampValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/kitPullReceiveDateValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/operYieldValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/operScrapValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/operPercentYieldValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/summaryPostingDateValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/summaryConfirmDateValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <View android:id="@+id/modeButtonsSection" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <View android:id="@+id/operTrackingSection" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/operTrackingToggle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <View android:id="@+id/operTrackingTableContainer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:id="@+id/operRowsTable" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+    <LinearLayout android:id="@+id/checkRuncardPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/checkRuncardRecyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/checkRuncardSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/checkRuncardMessage" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ProgressBar android:id="@+id/checkRuncardProgress" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <Button android:id="@+id/verifyButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/btn_return_scan" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/saveButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <View android:id="@+id/layout_action_buttons" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <ProgressBar android:id="@+id/saveProgressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <Button android:id="@+id/checkRuncardButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/closeCheckRuncardButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/checkB2bButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/holdForIrrButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/holdButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/splitButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/mergeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/rejectButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Button android:id="@+id/testButton" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <TextView android:id="@+id/goodQtyLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/scrapQtyLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/goodQtyInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/scrapQtyInput" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+</LinearLayout>
